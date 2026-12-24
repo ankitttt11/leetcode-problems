@@ -2,23 +2,22 @@ class Solution {
 public:
 int find_duplicate(vector<int>&nums)
 {
-    map<int ,int>m;
-    for(int i=0;i<nums.size();i++)
+    int i=0;
+    for(int j=1;j<nums.size();j++)
     {
-        m[nums[i]]++;
-    }
-    int index=0;
-    for(auto &it : m)
-    {
-        nums[index]=it.first;
-        index++;
-    }
+        if(nums[j]!=nums[i])
+        {
+            nums[i+1]=nums[j];
+            i++;
+        }
+   
 
 
-    return m.size();
+    }
+    return i+1;
 }
-
     int removeDuplicates(vector<int>& nums) {
-        return find_duplicate(nums);  
+        return find_duplicate(nums);
+        
     }
 };
