@@ -1,0 +1,9 @@
+# Submission History — 645. Set Mismatch
+
+**Difficulty:** Easy
+**Topics:** Array, Hash Table, Bit Manipulation, Sorting
+**Problem:** https://leetcode.com/problems/set-mismatch/
+
+| # | Date | Language | Status | Runtime | Memory | File |
+|---|------|----------|--------|---------|--------|------|
+| 1 | 2026-12-27 12:04 | C++ | ✅ Accepted | 55 ms (13.804599999999983%) | 36.7 MB (5.635099999999978%) | [view](./2026-12-27_12-04_cpp_accepted.md) |
